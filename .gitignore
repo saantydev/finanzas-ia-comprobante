@@ -1,0 +1,12 @@
+# Entorno virtual
+.venv/
+venv/
+__pycache__/
+
+# Secretos y variables locales (NUNCA subir tu API Key)
+.env
+
+# Archivos locales de prueba y base de datos local
+*.db
+*.xlsx
+ticket.*
